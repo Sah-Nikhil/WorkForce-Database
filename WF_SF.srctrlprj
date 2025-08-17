@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<config>
+    <source_groups>
+        <source_group_60651561-1a66-4362-a860-6ecdecd2b203>
+            <name>Python Source Group</name>
+            <source_extensions>
+                <source_extension>.py</source_extension>
+            </source_extensions>
+            <source_paths>
+                <source_path>.continue</source_path>
+                <source_path>accounts.json</source_path>
+                <source_path>acknowledgements</source_path>
+                <source_path>dada1.json</source_path>
+                <source_path>login.py</source_path>
+                <source_path>loginimg.png</source_path>
+                <source_path>logo.ico</source_path>
+                <source_path>main_yt.py</source_path>
+                <source_path>README.md</source_path>
+                <source_path>register.py</source_path>
+                <source_path>root.py</source_path>
+            </source_paths>
+            <status>enabled</status>
+            <type>Python Source Group</type>
+        </source_group_60651561-1a66-4362-a860-6ecdecd2b203>
+    </source_groups>
+    <version>8</version>
+</config>
